@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git init:*)",
+      "Bash(npm init:*)",
+      "Bash(npm install:*)",
+      "Bash(npm run dev:*)",
+      "Bash(timeout:*)",
+      "Bash(claude /plugin marketplace add affaan-m/everything-claude-code)",
+      "Bash(git clone:*)",
+      "Bash(if not exist \"%USERPROFILE%\\\\.claude\" mkdir \"%USERPROFILE%\\\\.claude\")",
+      "Bash(npm run build:*)",
+      "Bash(npx vercel --prod --yes)",
+      "Bash(dir:*)"
+    ]
+  }
+}

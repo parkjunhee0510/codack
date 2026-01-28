@@ -1,0 +1,190 @@
+.conflict-popup .leaflet-popup-content-wrapper {
+  background: var(--color-bg-secondary);
+  color: var(--color-text-primary);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+  border: 1px solid var(--color-border);
+}
+
+.conflict-popup .leaflet-popup-tip {
+  background: var(--color-bg-secondary);
+  border: 1px solid var(--color-border);
+  border-top: none;
+  border-right: none;
+}
+
+.conflict-popup .leaflet-popup-close-button {
+  color: var(--color-text-secondary);
+  font-size: 20px;
+  padding: 8px;
+}
+
+.conflict-popup .leaflet-popup-close-button:hover {
+  color: var(--color-text-primary);
+}
+
+.popup-content {
+  padding: var(--spacing-xs);
+}
+
+.popup-title {
+  font-size: var(--font-size-lg);
+  font-weight: 600;
+  margin-bottom: var(--spacing-sm);
+  color: var(--color-text-primary);
+  line-height: 1.3;
+}
+
+.popup-meta {
+  display: flex;
+  gap: var(--spacing-sm);
+  margin-bottom: var(--spacing-md);
+}
+
+.popup-status,
+.popup-intensity {
+  padding: 2px 8px;
+  border-radius: var(--radius-sm);
+  font-size: var(--font-size-xs);
+  font-weight: 500;
+}
+
+.popup-status--진행중 {
+  background: rgba(231, 76, 60, 0.2);
+  color: var(--color-status-active);
+}
+
+.popup-status--휴전 {
+  background: rgba(243, 156, 18, 0.2);
+  color: var(--color-status-ceasefire);
+}
+
+.popup-status--긴장 {
+  background: rgba(52, 152, 219, 0.2);
+  color: var(--color-status-tension);
+}
+
+.popup-intensity--high {
+  background: rgba(231, 76, 60, 0.2);
+  color: var(--color-intensity-high);
+}
+
+.popup-intensity--medium {
+  background: rgba(243, 156, 18, 0.2);
+  color: var(--color-intensity-medium);
+}
+
+.popup-intensity--low {
+  background: rgba(39, 174, 96, 0.2);
+  color: var(--color-intensity-low);
+}
+
+.popup-info {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+  margin-bottom: var(--spacing-md);
+  padding: var(--spacing-sm);
+  background: var(--color-bg-tertiary);
+  border-radius: var(--radius-sm);
+}
+
+.popup-info-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.popup-label {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-secondary);
+}
+
+.popup-value {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-primary);
+  text-align: right;
+  max-width: 180px;
+}
+
+.popup-description {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  line-height: 1.5;
+  margin: 0;
+}
+
+.popup-buttons {
+  display: flex;
+  gap: var(--spacing-sm);
+  margin-top: var(--spacing-md);
+}
+
+.popup-detail-btn,
+.popup-news-btn {
+  flex: 1;
+  padding: var(--spacing-sm);
+  border: none;
+  border-radius: var(--radius-sm);
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.popup-detail-btn {
+  background: var(--color-accent);
+  color: white;
+}
+
+.popup-detail-btn:hover {
+  background: var(--color-accent-hover);
+}
+
+.popup-news-btn {
+  background: var(--color-bg-tertiary);
+  color: var(--color-text-primary);
+  border: 1px solid var(--color-border);
+}
+
+.popup-news-btn:hover {
+  background: var(--color-bg-primary);
+}
+
+.popup-actions {
+  display: flex;
+  gap: var(--spacing-sm);
+  margin-top: var(--spacing-sm);
+}
+
+.popup-edit-btn,
+.popup-delete-btn {
+  flex: 1;
+  padding: var(--spacing-sm);
+  border-radius: var(--radius-sm);
+  font-size: var(--font-size-sm);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.popup-edit-btn {
+  background: transparent;
+  border: 1px solid var(--color-accent);
+  color: var(--color-accent);
+}
+
+.popup-edit-btn:hover {
+  background: var(--color-accent);
+  color: white;
+}
+
+.popup-delete-btn {
+  background: transparent;
+  border: 1px solid var(--color-intensity-high);
+  color: var(--color-intensity-high);
+}
+
+.popup-delete-btn:hover {
+  background: var(--color-intensity-high);
+  color: white;
+}
